@@ -8,12 +8,6 @@
 
 ---
 
-## 📊 Project Preview
-
-![Employee Absenteeism Analytics](visuals/absenteeism_by_department.png)
-
-*2025 workforce analytics – departmental absence patterns.*
-
 ## 🎯 Business Problem
 
 Which workforce segments experience higher absenteeism, and how can HR use data to improve workforce planning?
