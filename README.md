@@ -88,11 +88,11 @@ employee-absenteeism-analysis/
     └── README.md
 ```
 
-- ## 🚀 Explore the Project
+## 🚀 Explore the Project
 
-- 📓 [Jupyter Notebook – Full Analysis](notebooks/employee_absenteeism_eda.ipynb)
-- 📊 [View Repository Files](https://github.com/rrmao-tech/employee-absenteeism-analysis)
-- 📊 [Departmental Absenteeism](visuals/absenteeism_by_department.png)
+- 📓 [Notebooks](https://github.com/rrmao-tech/employee-absenteeism-analysis/tree/main/notebooks)
+- 📄 [Reports](https://github.com/rrmao-tech/employee-absenteeism-analysis/tree/main/reports)
+- 📁 [Data Documentation](https://github.com/rrmao-tech/employee-absenteeism-analysis/tree/main/data)
 - 👥 [Employment-Type Analysis](visuals/absenteeism_by_employment_type.png)
 - 🔗 [Correlation Analysis](visuals/absenteeism_correlation.png)
 
