@@ -78,6 +78,11 @@ employee-absenteeism-analysis/
 - 📁 [HR Dataset](data/Mega_Supermart_HR_Dataset.xlsx)
 
 ---
+## Reproducibility
+
+This project includes a reproducibility guide covering the project requirements, Python environment setup, dependencies, notebook execution, analytical methodology and validation procedures.
+
+For detailed instructions, see the [Reproduction Guide](docs/reproduce.md).
 
 **Skills Demonstrated:** Python | HR Analytics | Exploratory Data Analysis | Statistical Testing | Data Visualisation | Business Intelligence
 
