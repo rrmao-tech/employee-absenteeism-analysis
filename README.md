@@ -1,107 +1,84 @@
-# 📊 Employee Absenteeism Analytics | Mega Supermart
+# 📊 Employee Absenteeism Analysis | Mega Supermart
 
-**Turning workforce data into actionable HR insights through Python and statistical analysis.**
+**Turning HR data into actionable workforce insights through Python, statistical analysis and data visualisation.**
 
-🐍 Python · 🐼 Pandas · 📈 Statistical Analysis · 📊 Data Visualisation · 📓 Jupyter Notebook
+## 🎯 Project Overview
 
-🔗 **[View GitHub Repository](https://github.com/rrmao-tech/employee-absenteeism-analysis)**
+This project analyses 1,200 employee records to investigate absenteeism patterns, compare workforce segments and identify factors associated with employee absence.
 
----
-
-## 🎯 Business Problem
-
-Which workforce segments experience higher absenteeism, and how can HR use data to improve workforce planning?
-
-This project analyses Mega Supermart's 2025 employee dataset to identify absence patterns, compare workforce groups and develop evidence-based HR recommendations.
-
-**Key discovery:** Part-time employees recorded a higher mean absence rate than full-time employees (3.94% vs. 2.23%), with a statistically significant difference (Welch's t-test, p < 0.001).
+The objective is to translate data-driven findings into practical recommendations for workforce planning and HR decision-making.
 
 ## 📈 Key Findings
 
-| Performance Indicator | Result |
-|---|---:|
-| Employees analysed | 1,200 |
-| Valid absence records | 1,198 |
-| Weighted absence rate | 2.52% |
-| Highest departmental rate | 3.38% |
-| Part-time mean absence rate | 3.94% |
-| Full-time mean absence rate | 2.23% |
-| High-absence outliers | 63 |
+- **Employment type:** Part-time employees recorded higher absenteeism than full-time employees.
+- **Departmental patterns:** Absence rates varied across departments.
+- **Statistical evidence:** Hypothesis testing identified significant differences between employment groups.
+- **Correlation analysis:** Age and length of service showed very weak relationships with absence rates.
+- **Data quality:** 1,198 valid absence records were retained for analysis.
 
-### 🔍 Three Business Insights
+## 📊 Data Visualisations
 
-**1. Departmental Differences**
+**1. Average Absence Rate by Department and Employment Type**
 
-Customer Service recorded the highest weighted absence rate (3.38%), approximately 2.36 times the Operations rate.
+![Absence Rate Comparison](visuals/01_absence_rate_by_department_employment_type.png)
 
-**2. Employment Type Matters**
+**2. Distribution of Absence Hours by Department**
 
-Part-time employees had a higher mean absence rate than full-time employees. The difference was statistically significant (p < 0.001).
+![Absence Hours Distribution](visuals/02_absence_hours_distribution_by_department.png)
 
-**3. Absenteeism Concentration**
+**3. Employee Absenteeism Correlation Heatmap**
 
-Customer Service part-time, Sales part-time and Sales full-time accounted for 82.54% of identified high-absence cases.
+![Correlation Heatmap](visuals/03_employee_absenteeism_correlation_heatmap.png)
 
-## 🧪 Analytical Approach
+**4. Length of Service vs. Absence Rate**
 
-- Data cleaning and quality validation
-- Exploratory Data Analysis (EDA)
-- Pearson and Spearman correlation analysis
-- IQR outlier detection
-- Welch's t-test and Chi-square testing
-- Cramér's V association analysis
-- Data visualisation and business interpretation
+![Length of Service Analysis](visuals/04_length_of_service_vs_absence_rate.png)
 
-**Technology Stack:** Python · Pandas · NumPy · SciPy · Matplotlib · Seaborn · Jupyter Notebook
+## 🧪 Methodology & Tools
+
+| Area | Techniques |
+|---|---|
+| Data preparation | Cleaning and validation |
+| Exploratory analysis | Group comparisons and descriptive statistics |
+| Statistical analysis | Welch's t-test, correlation and hypothesis testing |
+| Outlier detection | Interquartile Range (IQR) |
+| Visualisation | Matplotlib and Seaborn |
+
+**Technology:** Python · Pandas · NumPy · SciPy · Matplotlib · Seaborn · Jupyter Notebook
 
 ## 💡 Business Recommendations
 
-- 🎯 **HR Management:** Review departmental attendance patterns, particularly Customer Service and Sales.
-- 👥 **Workforce Planning:** Examine part-time scheduling and working arrangements.
-- 🔎 **Targeted Review:** Investigate high-absence patterns appropriately and individually.
-- 📈 **Performance Monitoring:** Establish regular workforce analytics reporting and attendance indicators.
-
-*These are proposed actions, not implemented interventions or measured business improvements.*
-
-## ⚠️ Limitations
-
-- Analysis represents a 2025 workforce snapshot.
-- Two records were excluded because of missing absence-rate data.
-- Statistical associations do not establish causation.
-- Outliers indicate potential areas for investigation, not employee misconduct.
+- Prioritise attendance monitoring in departments with higher absence rates.
+- Investigate differences in employment-type absence patterns.
+- Use statistical evidence to support workforce planning.
+- Strengthen HR reporting and ongoing absence monitoring.
 
 ## 📂 Repository Structure
 
 ```text
 employee-absenteeism-analysis/
-├── README.md
-├── requirements.txt
+├── data/
 ├── notebooks/
-│   └── employee_absenteeism_eda.ipynb
-├── visuals/
-│   ├── absenteeism_by_department.png
-│   ├── absenteeism_by_employment_type.png
-│   └── absenteeism_correlation.png
 ├── reports/
-│   └── EDA_Report.pdf
-└── data/
-    └── README.md
+├── visuals/
+│   ├── 01_absence_rate_by_department_employment_type.png
+│   ├── 02_absence_hours_distribution_by_department.png
+│   ├── 03_employee_absenteeism_correlation_heatmap.png
+│   └── 04_length_of_service_vs_absence_rate.png
+├── .gitignore
+├── LICENSE
+└── README.md
 ```
 
 ## 🚀 Explore the Project
 
-- 📓 [Jupyter Notebook – Exploratory Data Analysis](https://github.com/rrmao-tech/employee-absenteeism-analysis/blob/main/notebooks/employee_absenteeism_eda.ipynb)
-- 📄 [PDF Analysis Report](https://github.com/rrmao-tech/employee-absenteeism-analysis/blob/main/reports/Mega_Supermart_Employee_Absenteeism_EDA.pdf)
-- 📁 [HR Dataset](https://github.com/rrmao-tech/employee-absenteeism-analysis/blob/main/data/Mega_Supermart_HR_Dataset.xlsx)
-- 📂 [Data Folder](https://github.com/rrmao-tech/employee-absenteeism-analysis/tree/main/data)
-- 📂 [Complete Repository](https://github.com/rrmao-tech/employee-absenteeism-analysis)
-
-## 💼 Skills Demonstrated
-
-Python Analytics · HR Analytics · Statistical Testing · Data Quality · Data Visualisation · Business Intelligence · Business Analysis · Evidence-Based Decision Making
+- 📓 [Jupyter Notebook](notebooks/employee_absenteeism_eda.ipynb)
+- 📄 [PDF Analysis Report](reports/Mega_Supermart_Employee_Absenteeism_EDA.pdf)
+- 📊 [Four Data Visualisations](visuals/)
+- 📁 [HR Dataset](data/Mega_Supermart_HR_Dataset.xlsx)
 
 ---
 
-**Portfolio Project | HR Analytics | Data Analytics | Business Intelligence**
+**Skills Demonstrated:** Python | HR Analytics | Exploratory Data Analysis | Statistical Testing | Data Visualisation | Business Intelligence
 
-*Educational portfolio project. Findings represent observed patterns and statistical associations, not proven causal relationships. Only synthetic, anonymised or authorised data should be published.*
+*Note: Correlation does not imply causation. Statistical findings should be interpreted in the context of the dataset.*
