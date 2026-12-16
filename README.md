@@ -90,11 +90,11 @@ employee-absenteeism-analysis/
 
 ## 🚀 Explore the Project
 
-- 📓 [Notebooks](https://github.com/rrmao-tech/employee-absenteeism-analysis/tree/main/notebooks)
-- 📄 [Reports](https://github.com/rrmao-tech/employee-absenteeism-analysis/tree/main/reports)
-- 📁 [Data Documentation](https://github.com/rrmao-tech/employee-absenteeism-analysis/tree/main/data)
-- 👥 [Employment-Type Analysis](visuals/absenteeism_by_employment_type.png)
-- 🔗 [Correlation Analysis](visuals/absenteeism_correlation.png)
+- 📓 [Jupyter Notebook – Exploratory Data Analysis](https://github.com/rrmao-tech/employee-absenteeism-analysis/blob/main/notebooks/employee_absenteeism_eda.ipynb)
+- 📄 [PDF Analysis Report](https://github.com/rrmao-tech/employee-absenteeism-analysis/blob/main/reports/Mega_Supermart_Employee_Absenteeism_EDA.pdf)
+- 📁 [HR Dataset](https://github.com/rrmao-tech/employee-absenteeism-analysis/blob/main/data/Mega_Supermart_HR_Dataset.xlsx)
+- 📂 [Data Folder](https://github.com/rrmao-tech/employee-absenteeism-analysis/tree/main/data)
+- 📂 [Complete Repository](https://github.com/rrmao-tech/employee-absenteeism-analysis)
 
 ## 💼 Skills Demonstrated
 
