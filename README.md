@@ -16,6 +16,22 @@ The objective is to translate data-driven findings into practical recommendation
 - **Correlation analysis:** Age and length of service showed very weak relationships with absence rates.
 - **Data quality:** 1,198 valid absence records were retained for analysis.
 
+### Absenteeism by Employment Type
+
+Part-time employees recorded a higher weighted absence rate than full-time employees.
+
+| Employment Type | Valid Records | Weighted Absence Rate |
+|---|---:|---:|
+| Full-time | 863 | 2.22% |
+| Part-time | 337 | 3.75% |
+| **Total** | **1,200** | — |
+
+**Data note:** The dataset contains 1,200 records, of which 1,198 were valid for the absence analysis.
+
+The weighted absence rate was calculated using total absence hours divided by total scheduled working hours for each employment group.
+
+Part-time employees had a higher weighted absence rate (3.75%) than full-time employees (2.22%), indicating a difference in recorded absenteeism between the two employment groups. This finding should be interpreted alongside the statistical test results and the operational context.
+
 ## 📊 Data Visualisations
 
 **1. Average Absence Rate by Department and Employment Type**
