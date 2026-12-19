@@ -8,13 +8,16 @@ This project analyses 1,200 employee records to investigate absenteeism patterns
 
 The objective is to translate data-driven findings into practical recommendations for workforce planning and HR decision-making.
 
-## 📈 Key Findings
+## 📊 Key Findings
 
-- **Employment type:** Absence patterns differed between full-time and part-time employees.
-- **Departmental patterns:** Absence rates varied across departments.
-- **Statistical evidence:** Welch's t-test identified a statistically significant difference in absence hours between employment groups.
+- **Workforce coverage:** 1,200 employees, including 1,198 valid absence records.
+- **Overall absenteeism:** 2.52% weighted absence rate, calculated using total absent hours divided by scheduled hours for valid records.
+- **Employment type:** Part-time employees recorded a higher mean absence rate (3.94%) than full-time employees (2.23%).
+- **Departmental patterns:** Customer Service recorded the highest weighted absence rate (3.38%).
+- **Statistical evidence:** Welch's t-test identified a significant difference between employment groups (p < 0.001; Cohen's d = 0.447).
 - **Correlation analysis:** Age and length of service showed very weak relationships with absence rates.
-- **Data quality:** 1,198 valid absence records were retained for analysis.
+
+**Methodological note:** Mean employee absence rates and weighted absence rates are different measures. Two records with missing absence data were excluded from absence-rate calculations. Statistical associations do not establish causation.
 
 ### Absenteeism by Employment Type
 
