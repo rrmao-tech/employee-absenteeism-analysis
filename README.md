@@ -10,9 +10,9 @@ The objective is to translate data-driven findings into practical recommendation
 
 ## 📈 Key Findings
 
-- **Employment type:** Part-time employees recorded higher absenteeism than full-time employees.
+- **Employment type:** Absence patterns differed between full-time and part-time employees.
 - **Departmental patterns:** Absence rates varied across departments.
-- **Statistical evidence:** Hypothesis testing identified significant differences between employment groups.
+- **Statistical evidence:** Welch's t-test identified a statistically significant difference in absence hours between employment groups.
 - **Correlation analysis:** Age and length of service showed very weak relationships with absence rates.
 - **Data quality:** 1,198 valid absence records were retained for analysis.
 
@@ -26,11 +26,11 @@ Part-time employees recorded a higher weighted absence rate than full-time emplo
 | Part-time | 337 | 3.75% |
 | **Total** | **1,200** | — |
 
-**Data note:** The dataset contains 1,200 records, of which 1,198 were valid for the absence analysis.
+**Data note:** The dataset contains 1,200 employee records, of which 1,198 were valid for the absence analysis.
 
-The weighted absence rate was calculated using total absence hours divided by total scheduled working hours for each employment group.
+The weighted absence rate was calculated as total absence hours divided by total scheduled working hours for each employment group.
 
-Part-time employees had a higher weighted absence rate (3.75%) than full-time employees (2.22%), indicating a difference in recorded absenteeism between the two employment groups. This finding should be interpreted alongside the statistical test results and the operational context.
+The difference in weighted absence rates indicates higher recorded absenteeism among part-time employees. This finding should be interpreted alongside the statistical test results and operational context.
 
 ## 📊 Data Visualisations
 
