@@ -95,7 +95,7 @@ Reviewers should independently verify these results against the source data and 
 Compare the regenerated outputs with:
 
 - `visuals/` – analytical charts.
-- `reports/EDA_Report.pdf` – final analytical report.
+- `reports/Mega_Supermart_Employee_Absenteeism_EDA.pdf` – final analytical report.
 - `README.md` – project overview and key findings.
 
 ## 5. Reproduction Checklist
