@@ -20,7 +20,7 @@ The objective is to translate data-driven findings into practical recommendation
 
 Part-time employees recorded a higher weighted absence rate than full-time employees.
 
-| Employment Type | Valid Records | Weighted Absence Rate |
+| Employment Type | Employee Records | Weighted Absence Rate |
 |---|---:|---:|
 | Full-time | 863 | 2.22% |
 | Part-time | 337 | 3.75% |
